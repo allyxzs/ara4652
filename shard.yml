@@ -1,0 +1,10 @@
+name: ara4652
+version: 0.1.0
+authors:
+  - allyxzs
+description: "DIY Home Automation Chronicler — diy home automation chronicler with timeline, milestones, notes and retrospective (ARA 4652, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4652:
+    main: src/main.cr
